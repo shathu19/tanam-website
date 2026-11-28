@@ -248,6 +248,12 @@ h1 {
 
 .project > small { border-top: 1px solid #ffffff88; padding-top: 12px; width: max-content; }
 
+/* ---------- Principle band ---------- */
+
+.principle { padding: 20px 4.5vw 90px; }
+.principle p.lead { font-size: clamp(22px, 2.8vw, 34px); line-height: 1.25; letter-spacing: -.03em; max-width: 780px; margin: 0; color: var(--p); }
+.principle .facts { margin-top: 30px; }
+
 /* ---------- Manifesto band ---------- */
 
 .manifesto {
@@ -261,6 +267,7 @@ h1 {
 
 .manifesto p { font-size: clamp(50px, 7vw, 100px); line-height: .9; letter-spacing: -.08em; margin: 0; }
 .manifesto > small:last-child { grid-column: 2; color: #777168; margin-top: 15px; }
+.manifesto p.note { grid-column: 2; font-size: 15px; line-height: 1.6; letter-spacing: normal; color: #777168; max-width: 480px; }
 
 /* ---------- Footer ---------- */
 
@@ -418,6 +425,7 @@ form.contact-form button {
   .project { height: 480px; }
   .manifesto { padding: 55px 6vw; grid-template-columns: 1fr; gap: 30px; }
   .manifesto > small:last-child { grid-column: 1; }
+  .manifesto p.note { grid-column: 1; }
   .foot { padding: 35px 6vw 55px; gap: 25px; flex-wrap: wrap; }
   .legal { margin: 0 6vw; gap: 12px; flex-wrap: wrap; }
   .inner { padding: 8vh 6vw; }
