@@ -48,8 +48,9 @@ header {
   border-bottom: 1px solid var(--line);
 }
 
-.logo { font-weight: 900; font-size: 25px; letter-spacing: -2px; }
+.logo { display: flex; align-items: center; gap: 10px; font-weight: 900; font-size: 25px; letter-spacing: -2px; }
 .logo span { font: 10px var(--mono); color: var(--r); vertical-align: top; }
+.signet { width: 26px; height: 26px; flex-shrink: 0; color: var(--p); }
 
 nav { display: flex; gap: 40px; font: 11px var(--mono); text-transform: uppercase; letter-spacing: .12em; }
 nav a { opacity: .8; }
@@ -131,6 +132,17 @@ h1 {
   opacity: .75;
   left: -24%;
   top: -16%;
+}
+
+/* Diagonal contrast shard — echoes "a world in contrast" without a photo */
+.heroimage::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(115deg, transparent 40%, var(--r) 44%, var(--r) 50%, transparent 54%);
+  mix-blend-mode: multiply;
+  opacity: .6;
+  pointer-events: none;
 }
 
 .heroimage small {

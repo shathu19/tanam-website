@@ -72,9 +72,10 @@ Bereits eingerichtet: Projekt `tanam-website`, per Git-Integration mit
   Pages verbunden. Domain muss zuerst bei Wix verlängert werden (Ablauf
   03.12.2026), dann entweder per DNS-Eintrag bei Wix auf
   `tanam-website.pages.dev` zeigen, oder zu Cloudflare Registrar transferieren.
-- **TANAM-Signet / Logo**: Aktuell nur Text-Wortmarke `TANAM®` im Header. Ein
-  richtiges Signet kann in `assets/images/` abgelegt und in `.logo`
-  (`index.html` etc. + `assets/css/main.css`) eingebunden werden.
+- **TANAM-Signet**: Ein erstes eigenes Signet ist jetzt als Inline-SVG im
+  Header/Footer aller Seiten (Kreis mit rotem Halbkreis, Klasse `.signet`) —
+  bewusst einfach/geometrisch, als Platzhalter bis ein richtiges Markenzeichen
+  gestaltet ist.
 - **Bildwelt**: `hero.jpg`, `7x7.jpg` und `conversation.jpg` sind Ausschnitte
   aus einem KI-generierten Konzeptbild (`art-direction-reference.png`), nicht
   die finale, eigenständige Fotografie. Vor Veröffentlichung durch echte
@@ -89,7 +90,10 @@ Bereits eingerichtet: Projekt `tanam-website`, per Git-Integration mit
     `<form>` einsetzen),
   - oder vorerst ein einfacher `mailto:`-Link statt Formular.
 - **Kontaktadresse**: Noch zu bestätigen und auf der Kontaktseite zu ergänzen.
-- **Impressum / Datenschutzerklärung**: Vor Veröffentlichung noch zu ergänzen.
+- **Impressum / Datenschutzerklärung**: Ein Stub ist jetzt unter
+  `impressum.html` vorhanden (von allen Footern verlinkt), aber mit
+  Platzhaltern für Adresse/Sitz des Vereins — vor Veröffentlichung mit den
+  echten Angaben füllen.
 - **Google Fonts**: Werden aktuell per CDN geladen (`@import` in
   `main.css`). Für eine vollständig unabhängige Einrichtung lizenzierte
   Schriftdateien selbst hosten.
