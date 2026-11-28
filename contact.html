@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — TANAM</title>
+<meta name="description" content="Kontaktiere Verein TANAM.CH.">
+<link rel="stylesheet" href="assets/css/main.css">
+<script defer src="assets/js/main.js"></script>
+</head>
+<body>
+<div class="grain"></div>
+<header>
+  <a class="logo" href="index.html">TANAM<span>®</span></a>
+  <nav>
+    <a href="index.html#projects">Projects</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <button class="menu" aria-label="Menu"><i></i><i></i></button>
+</header>
+
+<main class="inner">
+  <small>05 / GET IN TOUCH</small>
+  <h1>Have an idea?<br><em>Let's talk.</em></h1>
+  <p class="lead">Ob Frage, Idee, Standortangebot oder Partnerschaft — wir melden uns so schnell wie möglich zurück.</p>
+
+  <!--
+    TODO: Statisches Hosting (Cloudflare Pages) verarbeitet keine Formular-Submits selbst.
+    Vor Veröffentlichung an einen Formular-Endpunkt anbinden (z.B. Cloudflare Pages
+    Functions, Formspree) oder die Aktion vorerst auf einen mailto:-Link umstellen.
+    Siehe README.md, Abschnitt "Kontaktformular".
+  -->
+  <form class="contact-form" id="contact-form" action="#" method="POST">
+    <div>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+    </div>
+    <div>
+      <label for="email">E-Mail</label>
+      <input type="email" id="email" name="email" required>
+    </div>
+    <div>
+      <label for="message">Nachricht</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+    </div>
+    <button type="submit">Nachricht senden ↗</button>
+  </form>
+  <p class="form-note" id="form-note"></p>
+
+  <a class="link" href="index.html">← Back to TANAM</a>
+</main>
+
+<footer>
+  <div class="legal">
+    <span>© Verein TANAM.CH <span class="year">2026</span></span>
+    <a href="about.html">ABOUT</a>
+    <a href="index.html">HOME</a>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("contact-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    document.getElementById("form-note").textContent =
+      "Formular ist noch nicht an einen Versand-Dienst angebunden — siehe README.md.";
+  });
+</script>
+</body>
+</html>
