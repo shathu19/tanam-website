@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Über uns — TANAM.CH</title>
+  <meta name="description" content="Wer hinter Verein TANAM.CH steht und wofür der Verein steht." />
+  <link rel="stylesheet" href="../assets/css/main.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a class="nav__brand" href="../index.html">TAN<span>AM</span>.CH</a>
+      <button class="nav__toggle" aria-label="Menü öffnen" aria-expanded="false">
+        <span></span>
+      </button>
+      <ul class="nav__links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../projects/index.html">Projekte</a></li>
+        <li><a href="index.html" aria-current="page">Über uns</a></li>
+        <li><a href="../contact/index.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <span class="eyebrow">Über uns</span>
+      <h1>Wer hinter TANAM.CH steht.</h1>
+      <p class="hero__lede">
+        TANAM.CH ist als Verein für Upcycling entstanden und wächst Schritt für
+        Schritt zu einer vielseitigen sozialen Initiative — getragen von Menschen,
+        die Bildung, Kunst und gesellschaftliches Engagement verbinden wollen.
+      </p>
+    </section>
+
+    <section class="section container">
+      <div class="people">
+        <div class="person">
+          <div class="person__photo" role="img" aria-label="Platzhalter-Porträt"></div>
+          <div class="person__role">Vorstand</div>
+          <h3>Cindy</h3>
+          <p>
+            Gründerin und Vorstandsmitglied von TANAM.CH. Verantwortet unter
+            anderem Organisation und Co-Projektleitung von «7×7: Der
+            Kleiderkofferraum» sowie die Weiterentwicklung des Vereins von
+            Upcycling hin zu einer breiteren sozialen Ausrichtung.
+          </p>
+        </div>
+
+        <div class="person">
+          <div class="person__photo" role="img" aria-label="Platzhalter-Porträt"></div>
+          <div class="person__role">Idee &amp; Projektleitung</div>
+          <h3>Shathusan</h3>
+          <p>
+            Idee, Konzept und Protagonist des fotografischen Kunstprojekts
+            «Ah, das macht doch nichts?». Bringt eine persönliche, geteilte
+            Erfahrung in ein Projekt ein, das Alltagsrassismus sichtbar macht.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section__head">
+        <span class="eyebrow">Unsere Haltung</span>
+        <h2>Von Upcycling zu einer breiteren Idee</h2>
+        <p>
+          Was als Verein für Upcycling begann, verstehen wir heute weiter gefasst:
+          als Haltung, nichts — weder Material noch Geschichten — leichtfertig
+          wegzuwerfen. Diese Haltung verbindet unsere Projekte in Kunst, Bildung
+          und sozialem Engagement.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="site-footer__row">
+      <span>&copy; <span id="year"></span> Verein TANAM.CH</span>
+      <span><a href="../contact/index.html">Kontakt</a></span>
+    </div>
+  </footer>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

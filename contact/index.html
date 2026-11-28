@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontakt — TANAM.CH</title>
+  <meta name="description" content="Kontaktiere Verein TANAM.CH." />
+  <link rel="stylesheet" href="../assets/css/main.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a class="nav__brand" href="../index.html">TAN<span>AM</span>.CH</a>
+      <button class="nav__toggle" aria-label="Menü öffnen" aria-expanded="false">
+        <span></span>
+      </button>
+      <ul class="nav__links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../projects/index.html">Projekte</a></li>
+        <li><a href="../about/index.html">Über uns</a></li>
+        <li><a href="index.html" aria-current="page">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <span class="eyebrow">Kontakt</span>
+      <h1>Schreib uns.</h1>
+      <p class="hero__lede">
+        Ob Frage, Idee, Standortangebot oder Partnerschaft — wir melden uns so
+        schnell wie möglich zurück.
+      </p>
+    </section>
+
+    <section class="section container">
+      <!--
+        TODO: Diese Seite ist als einfaches, funktionsfähiges Formular-Markup
+        vorbereitet. Da statisches Hosting (Cloudflare Pages / GitHub Pages)
+        selbst keine Formulare verarbeitet, muss das <form>-Element noch an
+        einen Formular-Endpunkt angebunden werden (z.B. Cloudflare Pages
+        Functions, Formspree o.Ä.) oder vorerst durch einen mailto:-Link
+        ersetzt werden. Siehe README.md, Abschnitt "Kontaktformular".
+      -->
+      <form id="contact-form" action="#" method="POST">
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required />
+        </div>
+        <div>
+          <label for="email">E-Mail</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+        <div>
+          <label for="message">Nachricht</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button class="btn btn--primary" type="submit">Nachricht senden</button>
+      </form>
+      <p id="form-note" style="margin-top: 1rem; color: var(--color-ink-soft);"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="site-footer__row">
+      <span>&copy; <span id="year"></span> Verein TANAM.CH</span>
+      <span><a href="index.html">Kontakt</a></span>
+    </div>
+  </footer>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="../assets/js/main.js"></script>
+  <script>
+    // Platzhalter-Logik, bis ein echter Formular-Endpunkt angebunden ist.
+    document.getElementById("contact-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      document.getElementById("form-note").textContent =
+        "Formular ist noch nicht an einen Versand-Dienst angebunden — siehe README.md.";
+    });
+  </script>
+</body>
+</html>

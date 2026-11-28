@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TANAM.CH — Verein für Upcycling, Kunst & soziale Projekte</title>
+  <meta name="description" content="TANAM.CH ist ein Verein, der Upcycling, Kunst und soziale Projekte verbindet — mit aktuellen Projekten «Ah, das macht doch nichts?» und «7×7: Der Kleiderkofferraum»." />
+  <link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a class="nav__brand" href="index.html">TAN<span>AM</span>.CH</a>
+      <button class="nav__toggle" aria-label="Menü öffnen" aria-expanded="false">
+        <span></span>
+      </button>
+      <ul class="nav__links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="projects/index.html">Projekte</a></li>
+        <li><a href="about/index.html">Über uns</a></li>
+        <li><a href="contact/index.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <span class="eyebrow">Verein TANAM.CH</span>
+      <h1>Aus Altem Neues machen — in Kunst, Bildung und Gesellschaft.</h1>
+      <p class="hero__lede">
+        TANAM.CH begann als Verein für Upcycling und wächst zu einer vielseitigen
+        sozialen Initiative: Wir verbinden Kunst, Bildung und gesellschaftliches
+        Engagement, um Dinge und Geschichten weiterzugeben, statt sie
+        zu verschwenden.
+      </p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="projects/index.html">Unsere Projekte ansehen</a>
+        <a class="btn btn--ghost" href="about/index.html">Wer wir sind</a>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section__head">
+        <span class="eyebrow">Aktuell</span>
+        <h2>Zwei Projekte, eine Haltung</h2>
+        <p>
+          Beide laufenden Projekte drehen sich um dieselbe Idee: Weitergeben statt
+          Wegwerfen — von Kleidung ebenso wie von Geschichten, die sonst
+          übersehen werden.
+        </p>
+      </div>
+
+      <div class="grid">
+        <a class="card" href="projects/ah-das-macht-doch-nichts/index.html">
+          <span class="card__tag">Fotografisches Kunstprojekt</span>
+          <h3>«Ah, das macht doch nichts?»</h3>
+          <p>
+            Eine fotografische Auseinandersetzung mit der ständigen Falschschreibung
+            von Namen — und was das mit Alltagsrassismus zu tun hat.
+          </p>
+        </a>
+
+        <a class="card" href="projects/7x7/index.html">
+          <span class="card__tag">Readymade-Skulptur &amp; Kleidertausch</span>
+          <h3>«7×7: Der Kleiderkofferraum»</h3>
+          <p>
+            Ein BMW Cabriolet wird zur mobilen Kleidertausch-Station — sieben
+            Wochen, sieben Orte in der Zentralschweiz.
+          </p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section__head">
+        <span class="eyebrow">Mitmachen</span>
+        <h2>Lust, TANAM.CH zu unterstützen?</h2>
+        <p>
+          Ob als Venue, Kooperationspartner:in oder einfach mit einer Nachricht —
+          wir freuen uns über jeden Kontakt.
+        </p>
+      </div>
+      <a class="btn btn--primary" href="contact/index.html">Kontakt aufnehmen</a>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="site-footer__row">
+      <span>&copy; <span id="year"></span> Verein TANAM.CH</span>
+      <span><a href="contact/index.html">Kontakt</a></span>
+    </div>
+  </footer>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projekte — TANAM.CH</title>
+  <meta name="description" content="Übersicht der aktuellen TANAM.CH-Projekte: «Ah, das macht doch nichts?» und «7×7: Der Kleiderkofferraum»." />
+  <link rel="stylesheet" href="../assets/css/main.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a class="nav__brand" href="../index.html">TAN<span>AM</span>.CH</a>
+      <button class="nav__toggle" aria-label="Menü öffnen" aria-expanded="false">
+        <span></span>
+      </button>
+      <ul class="nav__links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="index.html" aria-current="page">Projekte</a></li>
+        <li><a href="../about/index.html">Über uns</a></li>
+        <li><a href="../contact/index.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <span class="eyebrow">Projekte</span>
+      <h1>Was wir gerade bauen.</h1>
+      <p class="hero__lede">
+        Zwei unabhängige, aber verwandte Projekte — eines in der Fotografie,
+        eines im öffentlichen Raum. Beide erzählen von Weitergeben statt
+        Wegwerfen.
+      </p>
+    </section>
+
+    <section class="section container">
+      <div class="grid">
+        <a class="card" href="ah-das-macht-doch-nichts/index.html">
+          <span class="card__tag">Fotografisches Kunstprojekt</span>
+          <h3>«Ah, das macht doch nichts?»</h3>
+          <p>
+            Sechs fotografische Gegenüberstellungen von Porträts und real erlebten
+            Namens-Falschschreibungen, plus ein siebtes Element mit der korrekten
+            Schreibweise. Idee &amp; Protagonist: Shathusan. Fotografie: Nicco Lietha.
+          </p>
+        </a>
+
+        <a class="card" href="7x7/index.html">
+          <span class="card__tag">Readymade-Skulptur &amp; Kleidertausch</span>
+          <h3>«7×7: Der Kleiderkofferraum»</h3>
+          <p>
+            Ein BMW Cabriolet als Readymade-Skulptur und mobile Kleidertausch-Station,
+            sieben Wochen lang an sieben Orten in der Zentralschweiz im Sommer 2027.
+          </p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="site-footer__row">
+      <span>&copy; <span id="year"></span> Verein TANAM.CH</span>
+      <span><a href="../contact/index.html">Kontakt</a></span>
+    </div>
+  </footer>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
