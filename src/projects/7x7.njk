@@ -1,0 +1,53 @@
+---
+permalink: projects/7x7/index.html
+---
+{% set p = projects["7x7"] %}
+<!doctype html>
+<html lang="de">
+<head>
+{% set asset_prefix = "../../" %}
+{% set title = p.title %}
+{% set description = p.description %}
+{% include "head.njk" %}
+</head>
+<body>
+<div class="grain"></div>
+{% set prefix = "../../" %}
+{% include "header.njk" %}
+
+<main>
+  <section class="project-hero">
+    <img src="../../{{ p.image }}" alt="">
+    <div>
+      <small>{{ p.meta }}</small>
+      <h1>{{ p.heading | safe }}</h1>
+    </div>
+  </section>
+
+  <section class="project-copy">
+    <small>{{ p.intro_label }}</small>
+    <p>{{ p.intro_lead }}</p>
+    {% for para in p.intro_paragraphs %}
+    <p class="bodycopy">{{ para | safe }}</p>
+    {% endfor %}
+
+    <ul class="facts">
+      {% for fact in p.facts %}
+      <li>{{ fact | safe }}</li>
+      {% endfor %}
+    </ul>
+
+    <a class="link" href="../../index.html#projects">← ALL PROJECTS</a>
+  </section>
+</main>
+
+<footer>
+  <div class="legal">
+    <span>© Verein TANAM.CH <span class="year">2026</span></span>
+    <a href="../../about.html">ABOUT</a>
+    <a href="../../contact.html">CONTACT</a>
+    <a href="../../impressum.html">IMPRESSUM</a>
+  </div>
+</footer>
+</body>
+</html>

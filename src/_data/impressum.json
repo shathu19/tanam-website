@@ -1,0 +1,15 @@
+{
+  "title": "Impressum — TANAM",
+  "description": "Impressum von Verein TANAM.CH.",
+  "label": "06 / IMPRESSUM",
+  "heading_line1": "Impressum &amp;",
+  "heading_line2": "Datenschutz.",
+  "lead": "Anbieterkennzeichnung gemäss Art. 3 UWG.",
+  "address_block": "<strong>Verein TANAM.CH</strong><br>[Adresse/Sitz des Vereins — TODO]<br>Schweiz",
+  "representation": "Vertreten durch den Vorstand.<br>Kontakt: siehe <a class=\"link\" href=\"contact.html\">Kontaktseite</a>.",
+  "facts": [
+    "Verantwortlich für den Inhalt dieser Website: Vorstand Verein TANAM.CH",
+    "Diese Website ist eine statische Seite ohne eigene Datenbank; das Kontaktformular sendet Anfragen derzeit noch nicht weiter (siehe README) — es werden noch keine Formulardaten gespeichert oder verarbeitet",
+    "Sobald ein Formular-Backend angebunden ist, hier ergänzen: welche Daten erhoben werden, wie lange sie aufbewahrt werden und an wen sie weitergeleitet werden"
+  ]
+}

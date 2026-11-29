@@ -1,0 +1,7 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{% if theme_color %}<meta name="theme-color" content="{{ theme_color }}">{% endif %}
+<title>{{ title }}</title>
+<meta name="description" content="{{ description }}">
+<link rel="stylesheet" href="{{ asset_prefix | default('') }}assets/css/main.css">
+<script defer src="{{ asset_prefix | default('') }}assets/js/main.js"></script>

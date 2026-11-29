@@ -1,0 +1,53 @@
+---
+permalink: impressum.html
+---
+<!doctype html>
+<html lang="de">
+<head>
+{% set asset_prefix = "" %}
+{% set title = impressum.title %}
+{% set description = impressum.description %}
+{% include "head.njk" %}
+</head>
+<body>
+<div class="grain"></div>
+{% set prefix = "" %}
+{% include "header.njk" %}
+
+<main class="inner">
+  <small>{{ impressum.label }}</small>
+  <h1>{{ impressum.heading_line1 | safe }}<br><em>{{ impressum.heading_line2 | safe }}</em></h1>
+
+  <!--
+    TODO vor Veröffentlichung: Platzhalter unten durch die echten Vereinsangaben
+    ersetzen (Sitz/Adresse, Vertretungsberechtigte, Handelsregister-/Vereins-Nr.
+    falls vorhanden, Kontakt). Ein Schweizer Verein braucht kein separates
+    "Impressum" im deutschen Sinn, aber Anbieterkennzeichnung (Name, Adresse,
+    Kontakt) und eine knappe Datenschutzerklärung (welche Daten das Kontakt-
+    formular sammelt und wie sie verwendet werden) sind vor dem Go-Live
+    sinnvoll zu ergänzen.
+  -->
+  <p class="lead">{{ impressum.lead }}</p>
+
+  <p class="bodycopy">{{ impressum.address_block | safe }}</p>
+
+  <p class="bodycopy">{{ impressum.representation | safe }}</p>
+
+  <ul class="facts">
+    {% for fact in impressum.facts %}
+    <li>{{ fact | safe }}</li>
+    {% endfor %}
+  </ul>
+
+  <a class="link" href="index.html">← Back to TANAM</a>
+</main>
+
+<footer>
+  <div class="legal">
+    <span>© Verein TANAM.CH <span class="year">2026</span></span>
+    <a href="about.html">ABOUT</a>
+    <a href="contact.html">CONTACT</a>
+  </div>
+</footer>
+</body>
+</html>

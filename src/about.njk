@@ -1,0 +1,48 @@
+---
+permalink: about.html
+---
+<!doctype html>
+<html lang="de">
+<head>
+{% set asset_prefix = "" %}
+{% set title = about.title %}
+{% set description = about.description %}
+{% include "head.njk" %}
+</head>
+<body>
+<div class="grain"></div>
+{% set prefix = "" %}
+{% include "header.njk" %}
+
+<main class="inner">
+  <small>{{ about.label }}</small>
+  <h1>{{ about.heading_line1 }}<br>{{ about.heading_line2 | safe }}</h1>
+  <p class="lead">{{ about.lead }}</p>
+  {% for para in about.body %}
+  <p class="bodycopy">{{ para | safe }}</p>
+  {% endfor %}
+
+  <div class="people">
+    {% for person in about.people %}
+    <div class="person">
+      <div class="portrait">{{ person.initials }}</div>
+      <div>
+        <small>{{ person.role | safe }}</small>
+        <h2>{{ person.name }}</h2>
+        <p>{{ person.bio }}</p>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</main>
+
+<footer>
+  <div class="legal">
+    <span>© Verein TANAM.CH <span class="year">2026</span></span>
+    <a href="contact.html">CONTACT</a>
+    <a href="impressum.html">IMPRESSUM</a>
+    <a href="index.html">HOME</a>
+  </div>
+</footer>
+</body>
+</html>

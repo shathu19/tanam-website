@@ -1,0 +1,48 @@
+{
+  "title": "TANAM — A world in contrast",
+  "description": "TANAM.CH — Verein für Upcycling, Kunst und soziale Projekte aus der Zentralschweiz.",
+  "theme_color": "#11110f",
+  "hero": {
+    "eyebrow": "VEREIN FÜR UPCYCLING, KUNST &amp; SOZIALE PROJEKTE",
+    "eyebrow_tag": "CH / 2026",
+    "claim_line1": "A world",
+    "claim_line2": "in contrast.",
+    "aside": "Aus Altem Neues machen.<br>Kunst, Bildung und<br>gesellschaftliches Engagement.",
+    "image_caption_top": "FIG. 001 — CONTRAST STUDY",
+    "image_caption_bottom": "INDEPENDENT<br>BY DESIGN",
+    "caption_left": "VEREIN TANAM.CH",
+    "caption_mid": "ZENTRALSCHWEIZ / SCHWEIZ",
+    "caption_right": "SCROLL TO EXPLORE ↓"
+  },
+  "intro": {
+    "label": "01 / DER VEREIN",
+    "text": "TANAM.CH begann mit Kleidertausch-Aktionen im öffentlichen Raum — unter anderem im Mall of Switzerland — und der schlichten Frage, was mit Dingen passiert, die niemand mehr will. Aus dieser Frage wuchs eine grössere: was mit allem passiert, das wir sonst einfach verschwinden lassen — auch mit <em>Geschichten</em>, auch mit <em>Namen</em>."
+  },
+  "projects_section": {
+    "label": "02 / AKTUELLE PROJEKTE",
+    "subtitle": "ZWEI PROJEKTE. EINE HALTUNG.",
+    "order": ["7x7", "ah-das-macht-doch-nichts"]
+  },
+  "principle": {
+    "label": "03 / WIE WIR ARBEITEN",
+    "subtitle": "TEILAUTONOME SYSTEME STATT GROSSER APPARATE",
+    "lead": "Jedes TANAM-Projekt folgt demselben Prinzip: «Bringe ein Teil, nimm ein Teil». TANAM stellt Ausrüstung, Logistik und Freiwillige — der jeweilige Ort nur die Fläche. Kein Verkauf, kein Mittelsmann: Menschen tauschen direkt untereinander, an Orten, die sie ohnehin besuchen.",
+    "facts": [
+      "Erprobt an bestehenden Kleidertausch-Standorten in der Zentralschweiz, darunter das Mall of Switzerland",
+      "Getragen von Freiwilligen und einem Vorstand statt von einem Businessplan",
+      "Dieselbe Haltung wandert von Projekt zu Projekt — vom Auto-Kofferraum bis zur Ausstellungswand"
+    ]
+  },
+  "manifesto": {
+    "label": "04 / WARUM TANAM",
+    "line1": "Nicht Upcycling allein.",
+    "line2": "Nicht Kunst allein.",
+    "line3": "Weitergeben statt Wegwerfen.",
+    "note": "Dieselbe Haltung verbindet unsere Projekte: der Kleiderkofferraum, der Kleidung vor dem Müll bewahrt, und die Fotografie, die eine Geschichte sichtbar macht, die sonst stillschweigend untergeht.",
+    "closing": "EIN VEREIN FÜR DINGE UND GESCHICHTEN, DIE SONST VERLOREN GEHEN."
+  },
+  "footer": {
+    "tagline": "Verein für Upcycling,<br>Kunst &amp; soziale Projekte.",
+    "cta": "Start a conversation ↗"
+  }
+}

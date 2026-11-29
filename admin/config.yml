@@ -1,0 +1,162 @@
+backend:
+  name: github
+  repo: shathu19/tanam-website
+  branch: main
+  base_url: https://tanam-cms-auth.workers.dev
+  auth_endpoint: auth
+
+publish_mode: simple
+media_folder: "assets/images"
+public_folder: "/assets/images"
+
+collections:
+  - name: "pages"
+    label: "Seiten"
+    files:
+      - name: "home"
+        label: "Startseite"
+        file: "src/_data/home.json"
+        fields:
+          - { label: "Seitentitel (Browser-Tab)", name: "title", widget: "string" }
+          - { label: "Meta-Beschreibung", name: "description", widget: "text" }
+          - label: "Hero"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Kicker-Zeile", name: "eyebrow", widget: "string" }
+              - { label: "Kicker-Tag (z.B. CH / 2026)", name: "eyebrow_tag", widget: "string" }
+              - { label: "Claim Zeile 1", name: "claim_line1", widget: "string" }
+              - { label: "Claim Zeile 2", name: "claim_line2", widget: "string" }
+              - { label: "Nebentext (HTML erlaubt, <br> für Zeilenumbruch)", name: "aside", widget: "text" }
+              - { label: "Bildunterschrift oben", name: "image_caption_top", widget: "string" }
+              - { label: "Bildunterschrift unten (HTML erlaubt)", name: "image_caption_bottom", widget: "text" }
+              - { label: "Fusszeile links", name: "caption_left", widget: "string" }
+              - { label: "Fusszeile mitte", name: "caption_mid", widget: "string" }
+              - { label: "Fusszeile rechts", name: "caption_right", widget: "string" }
+          - label: "Abschnitt: Der Verein"
+            name: "intro"
+            widget: "object"
+            fields:
+              - { label: "Label (z.B. 01 / DER VEREIN)", name: "label", widget: "string" }
+              - { label: "Text (HTML erlaubt)", name: "text", widget: "text" }
+          - label: "Abschnitt: Projekte (Überschrift)"
+            name: "projects_section"
+            widget: "object"
+            fields:
+              - { label: "Label", name: "label", widget: "string" }
+              - { label: "Untertitel", name: "subtitle", widget: "string" }
+              - label: "Reihenfolge der Projekt-Slugs"
+                name: "order"
+                widget: "list"
+                field: { label: "Slug", name: "slug", widget: "string" }
+          - label: "Abschnitt: Wie wir arbeiten"
+            name: "principle"
+            widget: "object"
+            fields:
+              - { label: "Label", name: "label", widget: "string" }
+              - { label: "Untertitel", name: "subtitle", widget: "string" }
+              - { label: "Haupttext", name: "lead", widget: "text" }
+              - label: "Fakten"
+                name: "facts"
+                widget: "list"
+                field: { label: "Fakt", name: "fact", widget: "string" }
+          - label: "Abschnitt: Manifest"
+            name: "manifesto"
+            widget: "object"
+            fields:
+              - { label: "Label", name: "label", widget: "string" }
+              - { label: "Zeile 1", name: "line1", widget: "string" }
+              - { label: "Zeile 2", name: "line2", widget: "string" }
+              - { label: "Zeile 3", name: "line3", widget: "string" }
+              - { label: "Verbindende Notiz", name: "note", widget: "text" }
+              - { label: "Schlusszeile", name: "closing", widget: "string" }
+          - label: "Footer"
+            name: "footer"
+            widget: "object"
+            fields:
+              - { label: "Tagline (HTML erlaubt)", name: "tagline", widget: "text" }
+              - { label: "Call-to-Action Text", name: "cta", widget: "string" }
+
+      - name: "about"
+        label: "Über uns"
+        file: "src/_data/about.json"
+        fields:
+          - { label: "Seitentitel (Browser-Tab)", name: "title", widget: "string" }
+          - { label: "Meta-Beschreibung", name: "description", widget: "text" }
+          - { label: "Label", name: "label", widget: "string" }
+          - { label: "Überschrift Zeile 1", name: "heading_line1", widget: "string" }
+          - { label: "Überschrift Zeile 2 (HTML erlaubt)", name: "heading_line2", widget: "string" }
+          - { label: "Lead-Text", name: "lead", widget: "text" }
+          - label: "Fliesstext-Absätze"
+            name: "body"
+            widget: "list"
+            field: { label: "Absatz", name: "paragraph", widget: "text" }
+          - label: "Personen"
+            name: "people"
+            widget: "list"
+            fields:
+              - { label: "Initialen", name: "initials", widget: "string" }
+              - { label: "Rolle", name: "role", widget: "string" }
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Bio", name: "bio", widget: "text" }
+
+      - name: "contact"
+        label: "Kontakt"
+        file: "src/_data/contact.json"
+        fields:
+          - { label: "Seitentitel (Browser-Tab)", name: "title", widget: "string" }
+          - { label: "Meta-Beschreibung", name: "description", widget: "text" }
+          - { label: "Label", name: "label", widget: "string" }
+          - { label: "Überschrift Zeile 1", name: "heading_line1", widget: "string" }
+          - { label: "Überschrift Zeile 2", name: "heading_line2", widget: "string" }
+          - { label: "Lead-Text", name: "lead", widget: "text" }
+
+      - name: "impressum"
+        label: "Impressum"
+        file: "src/_data/impressum.json"
+        fields:
+          - { label: "Seitentitel (Browser-Tab)", name: "title", widget: "string" }
+          - { label: "Meta-Beschreibung", name: "description", widget: "text" }
+          - { label: "Label", name: "label", widget: "string" }
+          - { label: "Überschrift Zeile 1", name: "heading_line1", widget: "string" }
+          - { label: "Überschrift Zeile 2", name: "heading_line2", widget: "string" }
+          - { label: "Lead-Text", name: "lead", widget: "string" }
+          - { label: "Adress-Block (HTML erlaubt)", name: "address_block", widget: "text" }
+          - { label: "Vertretung (HTML erlaubt)", name: "representation", widget: "text" }
+          - label: "Fakten"
+            name: "facts"
+            widget: "list"
+            field: { label: "Fakt", name: "fact", widget: "string" }
+
+  - name: "projects"
+    label: "Projekte"
+    folder: "src/_data/projects"
+    extension: "json"
+    format: "json"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Slug (= Dateiname, nicht ändern)", name: "slug", widget: "string" }
+      - { label: "Seitentitel (Browser-Tab)", name: "title", widget: "string" }
+      - { label: "Meta-Beschreibung", name: "description", widget: "text" }
+      - { label: "Meta-Zeile (auf der Projektseite)", name: "meta", widget: "string" }
+      - { label: "Meta-Zeile (auf der Karte, Startseite)", name: "card_meta", widget: "string" }
+      - { label: "Überschrift (HTML erlaubt, <br> für Umbruch)", name: "heading", widget: "text" }
+      - { label: "Karten-Titel (HTML erlaubt)", name: "card_title", widget: "text" }
+      - { label: "Karten-Untertitel", name: "card_subtitle", widget: "string" }
+      - label: "Bild"
+        name: "image"
+        widget: "image"
+        media_library:
+          config:
+            multiple: false
+      - { label: "Intro-Label (z.B. THE IDEA)", name: "intro_label", widget: "string" }
+      - { label: "Intro-Satz", name: "intro_lead", widget: "string" }
+      - label: "Fliesstext-Absätze"
+        name: "intro_paragraphs"
+        widget: "list"
+        field: { label: "Absatz", name: "paragraph", widget: "text" }
+      - label: "Fakten"
+        name: "facts"
+        widget: "list"
+        field: { label: "Fakt", name: "fact", widget: "string" }

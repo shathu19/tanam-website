@@ -1,0 +1,23 @@
+{
+  "name": "tanam-website",
+  "version": "1.0.0",
+  "description": "Leichtgewichtiges, statisches Website-Projekt für **tanam.ch** — HTML, CSS und JavaScript, ohne Framework. V2 ist die dunkle, editoriale Design-Richtung (DM Sans / DM Mono / Playfair Display, grosse Typografie, roter Akzent) mit den echten TANAM-Inhalten statt Platzhaltertexten. Gedacht zum direkten Bearbeiten in VS Code, mit Veröffentlichung über GitHub + Cloudflare Pages.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shathu19/tanam-website.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/shathu19/tanam-website/issues"
+  },
+  "homepage": "https://github.com/shathu19/tanam-website#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  }
+}

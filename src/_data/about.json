@@ -1,0 +1,26 @@
+{
+  "title": "About — TANAM",
+  "description": "Wer hinter Verein TANAM.CH steht.",
+  "label": "04 / ABOUT TANAM",
+  "heading_line1": "Ein Verein",
+  "heading_line2": "für <em>Weitergeben.</em>",
+  "lead": "TANAM.CH begann als Verein für Upcycling und wächst zu einer vielseitigen sozialen Initiative, die Kunst, Bildung und gesellschaftliches Engagement verbindet.",
+  "body": [
+    "Was als Upcycling-Projekt begann, verstehen wir heute weiter gefasst: als Haltung, nichts — weder Material noch Geschichten — leichtfertig wegzuwerfen. Diese Haltung verbindet unsere Projekte, von der Kleidertausch-Skulptur bis zur fotografischen Auseinandersetzung mit Alltagsrassismus.",
+    "TANAM.CH war 2022 Teilnehmer des youngCaritas Awards und hat seither mehrere Kleidertausch-Aktionen im öffentlichen Raum umgesetzt — getragen von Freiwilligen, nicht von einem Businessplan."
+  ],
+  "people": [
+    {
+      "initials": "C / M",
+      "role": "CO-FOUNDER / 01 — VORSTAND",
+      "name": "Cindy Mühlethaler",
+      "bio": "Gründerin und Vorstandsmitglied von TANAM.CH. Verantwortet unter anderem Organisation und Co-Projektleitung von «7×7: Der Kleiderkofferraum» sowie die Weiterentwicklung des Vereins von Upcycling hin zu einer breiteren sozialen Ausrichtung."
+    },
+    {
+      "initials": "S / T",
+      "role": "CO-FOUNDER / 02 — IDEE &amp; PROJEKTLEITUNG",
+      "name": "Shathusan Thurairajah",
+      "bio": "Idee, Konzept und Protagonist des fotografischen Kunstprojekts «Ah, das macht doch nichts?». Bringt eine persönliche, geteilte Erfahrung in ein Projekt ein, das Alltagsrassismus sichtbar macht."
+    }
+  ]
+}
